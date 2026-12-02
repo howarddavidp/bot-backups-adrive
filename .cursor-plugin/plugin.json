@@ -1,0 +1,31 @@
+{
+  "name": "bot-backups-adrive",
+  "displayName": "Bot Backups (ADrive)",
+  "version": "1.0.0",
+  "description": "Weekly per-bot Grok Bot backups into ADrive over SSH (rsync, with SFTP fallback): one folder per bot, secrets excluded, only changed bots uploaded, size-verified.",
+  "author": {
+    "name": "David Howard (Dave'O)"
+  },
+  "homepage": "https://github.com/howarddavidp/bot-backups-adrive",
+  "repository": "https://github.com/howarddavidp/bot-backups-adrive",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "backup",
+    "adrive",
+    "sftp",
+    "rsync",
+    "ssh",
+    "grok-bot",
+    "per-bot",
+    "weekly"
+  ],
+  "category": "productivity",
+  "tags": [
+    "backup",
+    "adrive",
+    "sftp",
+    "rsync"
+  ],
+  "skills": "./skills/"
+}
